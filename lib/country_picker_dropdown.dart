@@ -1,7 +1,7 @@
 import 'package:country_pickers/country.dart';
 import 'package:country_pickers/countries.dart';
 import 'package:country_pickers/utils/typedefs.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'utils/utils.dart';
 
 ///Provides a customizable [DropdownButton] for all countries

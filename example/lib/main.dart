@@ -1,6 +1,6 @@
 import 'package:country_pickers/country.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:country_pickers/country_pickers.dart';
 
 void main() => runApp(const MyApp());

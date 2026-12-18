@@ -356,3 +356,4 @@ build/
 # FVM Version Cache
 .fvm/
 example/ios/Flutter/flutter_export_environment.sh
+example/ios/Flutter/ephemeral/

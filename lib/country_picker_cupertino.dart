@@ -2,7 +2,7 @@ import 'package:country_pickers/countries.dart';
 import 'package:country_pickers/country.dart';
 import 'package:country_pickers/utils/typedefs.dart';
 import 'package:country_pickers/utils/utils.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'dart:core';
 
 const double defaultPickerSheetHeight = 216.0;
